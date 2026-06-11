@@ -1,0 +1,14 @@
+{
+  "startingLife": 25,
+  "startingHandSize": 4,
+  "secondPlayerBonusCards": 1,
+  "maxHandSize": 10,
+  "maxBoardSize": 7,
+  "startingManaCap": 1,
+  "manaPerTurn": 1,
+  "maxMana": 10,
+  "drawPerTurn": 1,
+  "deckSize": 20,
+  "maxCopies": 2,
+  "fatigue": true
+}

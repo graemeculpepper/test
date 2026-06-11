@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Sample Aggro",
+    "cards": {
+      "ember_whelp": 2,
+      "gutter_rat": 2,
+      "torch_runner": 2,
+      "moor_hound": 2,
+      "glade_archer": 2,
+      "pit_berserker": 2,
+      "night_reaper": 1,
+      "fire_bolt": 2,
+      "rally_cry": 2,
+      "hunting_party": 2,
+      "flame_sovereign": 1
+    }
+  },
+  {
+    "name": "Sample Control",
+    "cards": {
+      "shield_sprout": 2,
+      "stone_sentry": 2,
+      "scribe": 2,
+      "shrine_keeper": 2,
+      "temple_guardian": 2,
+      "ridge_giant": 2,
+      "mend": 2,
+      "plunder": 1,
+      "tidal_surge": 2,
+      "banish": 2,
+      "avalanche": 1
+    }
+  },
+  {
+    "name": "Sample Midrange",
+    "cards": {
+      "barrow_wight": 2,
+      "bog_lurker": 2,
+      "bone_heap": 2,
+      "war_chanter": 2,
+      "glass_drake": 2,
+      "storm_caller": 2,
+      "grave_tyrant": 2,
+      "night_reaper": 1,
+      "lightning": 2,
+      "siphon_life": 2,
+      "hunting_party": 1
+    }
+  }
+]
